@@ -1,16 +1,9 @@
-# Web3 Portfolio Tracker
+# Web3 Portfolio Tracker 💰
+Multi-chain portfolio with AI insights. EVM + Solana + Robinhood Chain.
 
-Multi-chain portfolio tracker with AI insights. EVM + Solana + Robinhood Chain unified dashboard
-
-## Features
-- 🔥 Built for scale — production-ready
-- 🤖 AI-powered automation
-- ⚡ Fast execution, minimal latency
-
-## Stack
-- Python 3.11+ / TypeScript
-- Browser Use / LangChain
-- Web3 / Solana / EVM
-
-## License
-MIT © 2026 yourddy1
+```python
+from src.fetcher import BalanceFetcher
+fetcher = BalanceFetcher()
+balances = await fetcher.fetch_all({"ethereum":"0x...","solana":"9XJU..."})
+```
+MIT © yourddy1
